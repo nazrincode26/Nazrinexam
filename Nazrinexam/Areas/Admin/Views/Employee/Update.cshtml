@@ -1,0 +1,11 @@
+﻿@using Nazrinexam.Areas.Admin.ViewModels.EmployeeVM
+@model UpdateEmployeeVM
+
+<form asp-controller="Controller" asp-action="Employee" method="post">
+    <div class="form-group">
+        <label for="position">Update Employee</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter Employee">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+</form>

@@ -1,0 +1,19 @@
+﻿@using Nazrinexam.Models
+@model List<Position>
+
+<table class="table">
+    <thead>
+        @foreach(var item in Model )
+        {
+ <tr>
+            <th scope="col">@item.Id</th>
+				<span asp-validation-for="@item.Name">
+				<th scope="col">@item.Name</th> </span>
+           
+            
+        </tr>
+
+        }
+       
+    </thead>
+</table>

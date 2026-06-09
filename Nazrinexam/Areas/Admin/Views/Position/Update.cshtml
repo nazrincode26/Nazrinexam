@@ -1,0 +1,11 @@
+﻿@using Nazrinexam.Areas.Admin.ViewModels.PositionVM
+@model UpdatePositionVM
+
+<form asp-controller="Position" asp-action="Update" method="post">
+    <div class="form-group">
+        <label for="position">Update Position</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter position">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+</form>
